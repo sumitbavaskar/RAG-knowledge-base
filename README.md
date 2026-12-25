@@ -4,8 +4,6 @@ Chat with your PDF documents using Retrieval-Augmented Generation (RAG). Upload 
 
 **Live demo:** [ADD YOUR STREAMLIT LINK HERE]
 
-![App screenshot](assets/screenshots/chat.png)
-<!-- Add 2-3 screenshots to assets/screenshots/ (upload page, chat with sources, document library) and update the paths. -->
 
 ## Why this project
 
